@@ -3716,3 +3716,5 @@
 2026-11-28 15:50:56.232166 - Birthday alert for Akshara Santhosh : tomorrow.
 2026-11-28 23:03:09.203974 - Email sent for tomorrow: Akshara Santhosh 
 2026-11-28 23:03:09.233804 - Birthday alert for Akshara Santhosh : tomorrow.
+2026-11-29 13:40:14.529378 - Email sent for today: Akshara Santhosh 
+2026-11-29 13:40:14.539628 - Birthday alert for Akshara Santhosh : today.
