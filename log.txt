@@ -3726,3 +3726,5 @@
 2026-11-30 15:57:56.167533 - Birthday alert for Ardra Haridas: tomorrow.
 2026-11-30 19:45:44.973080 - Email sent for tomorrow: Ardra Haridas
 2026-11-30 19:45:44.984187 - Birthday alert for Ardra Haridas: tomorrow.
+2026-12-01 08:01:10.345878 - Email sent for today: Ardra Haridas
+2026-12-01 08:01:10.360973 - Birthday alert for Ardra Haridas: today.
