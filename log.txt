@@ -3732,3 +3732,5 @@
 2026-12-01 22:57:41.067282 - Birthday alert for Ardra Haridas: today.
 2026-12-02 03:40:27.794515 - No birthdays today or tomorrow.
 2026-12-02 14:40:10.305816 - No birthdays today or tomorrow.
+2026-12-03 04:06:15.594851 - Email sent for tomorrow: Aby Varghese
+2026-12-03 04:06:15.604981 - Birthday alert for Aby Varghese: tomorrow.
