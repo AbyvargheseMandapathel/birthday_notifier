@@ -3740,3 +3740,5 @@
 2026-12-03 19:06:57.275599 - Birthday alert for Aby Varghese: tomorrow.
 2026-12-04 05:26:57.631555 - Email sent for today: Aby Varghese
 2026-12-04 05:26:57.645851 - Birthday alert for Aby Varghese: today.
+2026-12-04 15:25:06.314740 - Email sent for today: Aby Varghese
+2026-12-04 15:25:06.328495 - Birthday alert for Aby Varghese: today.
