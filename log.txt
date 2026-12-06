@@ -3754,3 +3754,7 @@
 2026-12-06 13:49:12.531267 - Birthday alert for Aleena Jomon: today.
 2026-12-06 13:49:13.301901 - Email sent for tomorrow: Drisik
 2026-12-06 13:49:13.311646 - Birthday alert for Drisik: tomorrow.
+2026-12-06 15:58:50.688322 - Email sent for today: Aleena Jomon
+2026-12-06 15:58:50.718544 - Birthday alert for Aleena Jomon: today.
+2026-12-06 15:58:53.563650 - Email sent for tomorrow: Drisik
+2026-12-06 15:58:53.593636 - Birthday alert for Drisik: tomorrow.
