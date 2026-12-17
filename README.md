@@ -1,14 +1,17 @@
 # birthday_notifier
 
+> Python project: birthday_notifier
+
 ## About
 
-No description has been written yet.
+This is a Python project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** Python
-- **Origin:** This is an original repository.
-- **Last updated:** 2026-12-17
+- **Key dependencies:** ﻿et-xmlfile, openpyxl, python-dotenv
 
-## Files
+## Project structure
 
 - `.github/`
 - `.gitignore`
@@ -18,6 +21,16 @@ No description has been written yet.
 - `requirements.txt`
 - `test.py`
 
+## Getting started
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
